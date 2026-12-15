@@ -1,0 +1,35 @@
+# Build products and downloaded dependencies
+/_deps/
+/build*/
+/out/
+/dist/
+.vs/
+.vscode/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.lib
+*.ilk
+*.user
+__pycache__/
+*.py[cod]
+*.zip
+*.7z
+
+# Local sessions and configuration
+.env
+.env.*
+*.ini
+!hitmancoop.example.ini
+*.log
+*.dmp
+*.mdmp
+*.sav
+*.save
+Hitman*-crash*.txt
+Hitman*-saves/
+*.key
+*.pem
+Thumbs.db
+.DS_Store

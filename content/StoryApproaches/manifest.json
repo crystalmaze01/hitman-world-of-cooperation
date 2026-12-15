@@ -1,0 +1,13 @@
+{
+  "id": "CrystalMaze.WorldOfCooperation.StoryApproaches",
+  "name": "World of Cooperation - Shared NPC Approaches",
+  "version": "1.0.0",
+  "frameworkVersion": "2.32.3",
+  "authors": [
+    "Crystal Maze"
+  ],
+  "description": "Shares supported NPC arrival conditions with the host for the current story route. Enable this module on both PCs.",
+  "contentFolders": [
+    "content"
+  ]
+}

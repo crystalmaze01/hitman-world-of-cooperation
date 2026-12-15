@@ -1,0 +1,39 @@
+HITMAN: World of Cooperation
+Build 29 / Revision 88 · First public pre-release · Windows x64 · 15 December 2026
+
+Development and support by Crystal Maze. See INSTALL.md for setup on both PCs.
+This is an independent modified version of HITMAN Co-op v0.15.0 by Jordan Rodrigues.
+Original HITMAN Co-op copyright (C) 2026 Jordan Rodrigues.
+https://github.com/JordanRodrigues021/hitman-coop
+Base commit dff79c0cadcce8630c527d85953c3ad7db99cc59
+Modified by Crystal Maze on 9 December 2026.
+Additional modifications through 15 December 2026.
+
+Changes in this distribution
+
+- Added shared story conditions and item access, scripted NPC movement and interaction support.
+- Added partner rescue, spectating, host-led mission start and experimental checkpoint recovery.
+- Reworked NPC playback, session transitions and handling of delayed world updates.
+- Added the in-game Co-op tab, pause menu, Team Link signals, team HUD, results and language settings.
+- Added a local test partner and automated checks for networking, game events and packaging.
+
+Use the same build and gameplay modules on both PCs. The game can still allow Push on a partner near a ledge. A fix is planned for a future update. For additional known issues see INSTALL.md.
+
+Licensing and acknowledgements
+
+Distributed under GNU GPL v3 or later without warranty. See LICENSE and CREDITS.md.
+When distributing the Windows builds, provide the matching source under the same license.
+Matching source and build instructions are in HITMAN-World-of-Cooperation-Build29-Rev88-Source.zip on the release page.
+The original credits and disclaimer are included as CREDITS.md and DISCLAIMER.md.
+No upstream endorsement or support is implied.
+
+ZHMModSDK by OrfeasZ and contributors — https://github.com/OrfeasZ/ZHMModSDK
+DirectX-Headers by Microsoft — https://github.com/microsoft/DirectX-Headers
+
+AI development credits and disclosure
+
+Original HITMAN Co-op — Jordan Rodrigues credits Claude (Anthropic) for helping him write the original code. See the preserved original credits in CREDITS.md.
+World of Cooperation — OpenAI Codex (Astra) wrote substantial portions of the new code, including UI and localization work, debugging and automated tests. Crystal Maze directed development, provided gameplay feedback and maintains World of Cooperation.
+OpenAI image generation produced menu artwork. ChatGPT helped draft the public descriptions.
+
+HITMAN is a trademark of IO Interactive A/S. This unofficial fan project is not affiliated with or endorsed by IO Interactive.

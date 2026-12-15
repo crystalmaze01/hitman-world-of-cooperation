@@ -1,0 +1,16 @@
+{
+  "id": "CrystalMaze.WorldOfCooperation.Pause",
+  "name": "World of Cooperation - Pause (EN)",
+  "version": "1.6.2",
+  "frameworkVersion": "2.32.3",
+  "authors": [
+    "Crystal Maze"
+  ],
+  "description": "Co-op in the 3.300 pause menu. Enable this module on both PCs.",
+  "contentFolders": [
+    "content"
+  ],
+  "blobsFolders": [
+    "blobs"
+  ]
+}

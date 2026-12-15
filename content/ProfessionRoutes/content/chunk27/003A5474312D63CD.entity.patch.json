@@ -1,0 +1,537 @@
+{
+  "tempHash": "003A5474312D63CD",
+  "tbluHash": "00F0B66866D126A5",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "7ec5588cf9872e1f",
+        {
+          "PatchArrayPropertyValue": [
+            "Completed",
+            [
+              {
+                "RemoveItemByValue": "1f388c3b24ec245c"
+              },
+              {
+                "AddItem": "da69b6915399ef22"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b89655bc9de95367",
+        {
+          "PatchArrayPropertyValue": [
+            "Completed",
+            [
+              {
+                "RemoveItemByValue": "4b4514b7fbb53826"
+              },
+              {
+                "AddItem": "9ab68cfb8131b0d6"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a1ee9071b10cec93",
+        {
+          "PatchArrayPropertyValue": [
+            "Completed",
+            [
+              {
+                "RemoveItemByValue": "7ace425f54557659"
+              },
+              {
+                "AddItem": "945b168e6099dca2"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a658b2402c3bf02b",
+        {
+          "PatchArrayPropertyValue": [
+            "Completed",
+            [
+              {
+                "RemoveItemByValue": "01a5d746d2daa2d6"
+              },
+              {
+                "AddItem": "bd5f741c514427da"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "0401e6df4f8f80de",
+        {
+          "PatchArrayPropertyValue": [
+            "Completed",
+            [
+              {
+                "RemoveItemByValue": "ec7aad5825ab0792"
+              },
+              {
+                "AddItem": "5348da2f134d042f"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "40814558a9c14854",
+        {
+          "parent": "231f536dc71ca008",
+          "name": "WOC peer profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "da69b6915399ef22",
+        {
+          "parent": "231f536dc71ca008",
+          "name": "WOC team profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "1f388c3b24ec245c",
+                "40814558a9c14854"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0051ce07f2dfe472",
+        {
+          "parent": "231f536dc71ca008",
+          "name": "WOC local condition result",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ff87b1adf190a544",
+        {
+          "parent": "231f536dc71ca008",
+          "name": "WOC query local condition",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "1f388c3b24ec245c"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "SetTrue": [
+                "0051ce07f2dfe472"
+              ]
+            },
+            "PollFalse": {
+              "SetFalse": [
+                "0051ce07f2dfe472"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "405e45ead277d6db",
+        {
+          "parent": "3e8f4358954fff59",
+          "name": "WOC peer profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "bd5f741c514427da",
+        {
+          "parent": "3e8f4358954fff59",
+          "name": "WOC team profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "01a5d746d2daa2d6",
+                "405e45ead277d6db"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "382e4ee8a3acf980",
+        {
+          "parent": "3e8f4358954fff59",
+          "name": "WOC local condition result",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a0239f916d695775",
+        {
+          "parent": "3e8f4358954fff59",
+          "name": "WOC query local condition",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "01a5d746d2daa2d6"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "SetTrue": [
+                "382e4ee8a3acf980"
+              ]
+            },
+            "PollFalse": {
+              "SetFalse": [
+                "382e4ee8a3acf980"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b288b1a1d024e39b",
+        {
+          "parent": "45c982c735381916",
+          "name": "WOC peer profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "5348da2f134d042f",
+        {
+          "parent": "45c982c735381916",
+          "name": "WOC team profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "ec7aad5825ab0792",
+                "b288b1a1d024e39b"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e86399c50674f135",
+        {
+          "parent": "45c982c735381916",
+          "name": "WOC local condition result",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "88cbcd62a5ad77d3",
+        {
+          "parent": "45c982c735381916",
+          "name": "WOC query local condition",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "ec7aad5825ab0792"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "SetTrue": [
+                "e86399c50674f135"
+              ]
+            },
+            "PollFalse": {
+              "SetFalse": [
+                "e86399c50674f135"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ff2e216b36e0fd55",
+        {
+          "parent": "9b824d64b6cf3bb6",
+          "name": "WOC peer profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "945b168e6099dca2",
+        {
+          "parent": "9b824d64b6cf3bb6",
+          "name": "WOC team profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "7ace425f54557659",
+                "ff2e216b36e0fd55"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "255277a063071d94",
+        {
+          "parent": "9b824d64b6cf3bb6",
+          "name": "WOC local condition result",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d19beb14fb710655",
+        {
+          "parent": "9b824d64b6cf3bb6",
+          "name": "WOC query local condition",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "7ace425f54557659"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "SetTrue": [
+                "255277a063071d94"
+              ]
+            },
+            "PollFalse": {
+              "SetFalse": [
+                "255277a063071d94"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e27b2abec6c0f82c",
+        {
+          "parent": "862aa12b2708d03f",
+          "name": "WOC peer profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9ab68cfb8131b0d6",
+        {
+          "parent": "862aa12b2708d03f",
+          "name": "WOC team profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "4b4514b7fbb53826",
+                "e27b2abec6c0f82c"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "7cb973b4735756cf",
+        {
+          "parent": "862aa12b2708d03f",
+          "name": "WOC local condition result",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "38615925e9909b16",
+        {
+          "parent": "862aa12b2708d03f",
+          "name": "WOC query local condition",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "4b4514b7fbb53826"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "SetTrue": [
+                "7cb973b4735756cf"
+              ]
+            },
+            "PollFalse": {
+              "SetFalse": [
+                "7cb973b4735756cf"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

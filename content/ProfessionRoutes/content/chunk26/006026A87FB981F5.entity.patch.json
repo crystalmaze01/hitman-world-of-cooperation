@@ -1,0 +1,81 @@
+{
+  "tempHash": "006026A87FB981F5",
+  "tbluHash": "000A254D361DC059",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "d1b2010e304e7168",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_rEnableCondition",
+            "value": "f02f8579e477a8ba"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b0c8ab80792b0764",
+        {
+          "PatchArrayPropertyValue": [
+            "m_EnableConditions",
+            [
+              {
+                "RemoveItemByValue": "7e999c13b48a0bb5"
+              },
+              {
+                "AddItemAfter": [
+                  "38effb1ce97ee33e",
+                  "f02f8579e477a8ba"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "84b6d11b5b298683",
+        {
+          "parent": "fe7aa9e59ad4e4ec",
+          "name": "WOC peer profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "f02f8579e477a8ba",
+        {
+          "parent": "fe7aa9e59ad4e4ec",
+          "name": "WOC team profession",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "7e999c13b48a0bb5",
+                "84b6d11b5b298683"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

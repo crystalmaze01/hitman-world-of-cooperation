@@ -1,0 +1,14 @@
+{
+  "id": "CrystalMaze.WorldOfCooperation.ActorVariations",
+  "name": "World of Cooperation - Shared NPC Movement Presets",
+  "version": "1.0.1",
+  "frameworkVersion": "2.32.3",
+  "authors": [
+    "Crystal Maze"
+  ],
+  "description": "Shares supported scripted NPC movement preset selections for individually bound actors. Preserves numeric resource properties in the island scenes. Enable shared scripted actions on both PCs.",
+  "scripts": ["RestoreNumericProperties.ts"],
+  "contentFolders": [
+    "content"
+  ]
+}

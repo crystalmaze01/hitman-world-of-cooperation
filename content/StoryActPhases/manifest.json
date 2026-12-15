@@ -1,0 +1,14 @@
+{
+  "id": "CrystalMaze.WorldOfCooperation.StoryActPhases",
+  "name": "World of Cooperation - Shared NPC Screenplays",
+  "version": "1.3.1",
+  "frameworkVersion": "2.32.3",
+  "authors": [
+    "Crystal Maze"
+  ],
+  "description": "Shares supported scripted NPC actions, including authored completion cues, linked speech decisions and prop fallbacks. Enable shared scripted actions on both PCs.",
+  "scripts": ["StageSharedTemplate.ts"],
+  "contentFolders": [
+    "content"
+  ]
+}

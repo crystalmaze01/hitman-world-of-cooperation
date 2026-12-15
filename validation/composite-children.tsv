@@ -1,0 +1,7 @@
+act_template	archive	blueprint	blueprint_archive	state_alias_factory	start_forwardings	public_outputs
+0020C25A3A35BD0B	chunk0.rpkg	007B35E48BB1D946	chunk0.rpkg	00DBE029A2634978	1	OnActDone|OnActTimeout|OnReached|OnStart
+002CF899F1932EC3	chunk0patch4.rpkg	00A9E65CCD517675	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnNoItem|OnReached|OnStart
+0047E18813058BEF	chunk0patch4.rpkg	00D9887F9C8BA1D5	chunk0patch2.rpkg	00DBE029A2634978	1	Drinking|OnActTimeout|OnNoItem|OnReached|OnStart|Poisoned
+00894520A918DAE6	chunk8patch4.rpkg	002633ED874BEFB6	chunk8.rpkg	00DBE029A2634978	1	OnActTimeout|OnNoItem|OnReached|OnStart
+00B53180DABA20D6	chunk0patch4.rpkg	008E7CDF0890012D	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnNoItem|OnStart
+00DBE029A2634978	chunk0.rpkg	008026AE7F8E3D62	chunk0.rpkg	002E44302D9B5617	1	OnAbort|OnAbortEntering|OnAbortStart|OnActDone|OnActTimeout|OnDramaNewBehavior|OnDramaResuming|OnEntering|OnInterrupted|OnReached|OnStart|OnTerminate

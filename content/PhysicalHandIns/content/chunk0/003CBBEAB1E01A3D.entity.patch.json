@@ -1,0 +1,67 @@
+{
+  "tempHash": "003CBBEAB1E01A3D",
+  "tbluHash": "001E7C72A8A0ADA8",
+  "patch": [
+    {
+      "AddEntity": [
+        "c470003600000001",
+        {
+          "parent": "176901f6e40c1022",
+          "name": "WOC physical item permission",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c470003600000002",
+        {
+          "parent": "176901f6e40c1022",
+          "name": "WOC give interaction conditions",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ALL"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "ad037d9b5f4ad118",
+                "c470003600000001"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "996b9a0ecc3397ae",
+        {
+          "PatchArrayPropertyValue": [
+            "m_aValues",
+            [
+              {
+                "RemoveItemByValue": "ad037d9b5f4ad118"
+              },
+              {
+                "AddItem": "c470003600000002"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

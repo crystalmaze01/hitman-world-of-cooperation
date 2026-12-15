@@ -1,0 +1,66 @@
+act_template	archive	blueprint	blueprint_archive	state_alias_factory	start_forwardings	public_outputs
+00012674A94887C4	chunk21.rpkg	00D1F4C5FB664726	chunk21.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0003B17E64C01568	chunk8patch2.rpkg	0065ADABE7FD7A65	chunk8.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart|Pissing_Finished|Pissing_Started
+0005F72E984CB095	chunk0patch4.rpkg	005631BFC71592D4	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00066F00B8055A58	chunk24.rpkg	00AFE3469FCE55AF	chunk24.rpkg	00DBE029A2634978	1	OnActDone|OnActTimeout|OnReached|OnStart
+000D33C814B9F5BD	chunk0.rpkg	00FBA1D9C12762E9	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0012A4D8C60AD5CB	chunk21patch4.rpkg	00D6C1EE70C3545B	chunk21.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00133287F886D4FD	chunk0.rpkg	00C6E5050EF06B9A	chunk0.rpkg	00DBE029A2634978	1	OnActDone|OnReached|OnStart
+001B6D2CB339D63A	chunk0patch4.rpkg	00BB1E8BA410CEA8	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+001FD3D34D7ADA4A	chunk0patch4.rpkg	00399AFBCB360653	chunk0patch4.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0020C25A3A35BD0B	chunk0.rpkg	007B35E48BB1D946	chunk0.rpkg	00DBE029A2634978	1	OnActDone|OnActTimeout|OnReached|OnStart
+002169E054C619A0	chunk21.rpkg	007834B3036409D9	chunk21.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00263A12AF055784	chunk21.rpkg	00B60E1EAE27353D	chunk21.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+002712E812EF8B31	chunk0patch4.rpkg	003B60AFC76CB305	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0029ECC5A63390F7	chunk0patch4.rpkg	0086D4AD8163EFF7	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+002CF899F1932EC3	chunk0patch4.rpkg	00A9E65CCD517675	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnNoItem|OnReached|OnStart
+002F84AE4C39745F	chunk0.rpkg	00CF14594577C1E0	chunk0.rpkg	00DBE029A2634978	1	OnActDone|OnActTimeout|OnReached|OnStart
+002FFB86F0B2A16D	chunk0patch4.rpkg	00660A607CD6B0DF	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0030825F5C8AA5A4	chunk0patch4.rpkg	004351084F2A41E6	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00352FABB7A8F996	chunk0.rpkg	0001E754FFB911DF	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnInterrupted|OnReached|OnStart
+0037B49CCED985E6	chunk0.rpkg	00B6FFE9B31E13A7	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+003FE09CA71A6437	chunk0.rpkg	003769881105E845	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00411706EFC4FC93	chunk0.rpkg	00AC7EC510E6DCCE	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0042594ADCBFE709	chunk0patch4.rpkg	0092F77259809DF3	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00434DFE2E016605	chunk21patch4.rpkg	00CFD67309B49BB8	chunk21.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+004405520432BED5	chunk0.rpkg	00F0BACBAEF93D44	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0044573338A35729	chunk0.rpkg	00A9FCBA70905457	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+004D01552885A9C2	chunk8.rpkg	00B5148A9B011429	chunk8.rpkg		1	OnActTimeout|OnNoItem|OnReached|OnStart
+004FBB3007744F69	chunk27.rpkg	004DA46DAC3A4B40	chunk27.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0053C65B4BC11FB5	chunk0patch4.rpkg	001E2C7809513601	chunk0.rpkg	00DBE029A2634978	1	OnAbort|OnActTimeout|OnReached|OnStart
+005605F05F558E37	chunk0.rpkg	00FE24A3618087CC	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+005A22BB39C19DB3	chunk0patch4.rpkg	004D5A988C0CE848	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+005AD302261B4D4F	chunk0.rpkg	0036CFA4247DF804	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0070259947D3EC5F	chunk8.rpkg	00251E617B39704A	chunk8.rpkg		1	OnActTimeout|OnNoItem|OnReached|OnStart
+00726735DC22ADCF	chunk8.rpkg	00F76388F580145F	chunk8.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+007EA36118FA6032	chunk21.rpkg	00C0AA6000D8D9B4	chunk21.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+007FB45620F8DE03	chunk0.rpkg	00DA4F7F77F74704	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+0080B3E313E4A3F4	chunk0.rpkg	00CD4CC3A71746EA	chunk0.rpkg		1	OnActTimeout|OnNoItem|OnReached|OnStart
+0082A908087D60DB	chunk0patch4.rpkg	00A94DFF152B86D8	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnPhoneShown|OnReached|OnStart
+0096730B658448D4	chunk25.rpkg	00968C5F58063058	chunk25.rpkg	00DBE029A2634978	1	OnActDone|OnActTimeout|OnReached|OnStart
+009BCCF369771793	chunk0.rpkg	00D11EDB510ADC28	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00ACA1DB6E152C28	chunk21.rpkg	00EA2BE0336A6268	chunk21.rpkg	00DBE029A2634978	1	OnActTimeout|OnInterrupted|OnReached|OnStart
+00B0BA2E87F2ECCD	chunk0patch2.rpkg	005FDF2D7950FCE5	chunk0.rpkg	00DBE029A2634978	1	OnAbort|OnActTimeout|OnPhoneShown|OnReached|OnStart
+00B41988865142D2	chunk0patch4.rpkg	004AFC6C7F5E598B	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00B474C5EECDEA95	chunk0patch3.rpkg	00368D4043E0FB89	chunk0patch3.rpkg	00DBE029A2634978	1	OnActDone|OnReached|OnStart
+00BAEF91C92A8B74	chunk0patch3.rpkg	00576257BEC8C602	chunk0patch4.rpkg	00DBE029A2634978	1	CompletedSpeak|OnActTimeout|OnReached|OnStart
+00C2F17006083437	chunk26.rpkg	003EF2141E699E60	chunk26.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00CBC079CF2C0B9B	chunk0patch3.rpkg	0016C1890B656526	chunk0patch3.rpkg	00DBE029A2634978	1	OnAbort|OnActDone|OnReached|OnStart
+00CD2C6F37636A63	chunk0.rpkg	00180C9D479E933B	chunk0.rpkg		1	DoneTalking|IsTalking|OnActTimeout|OnReached|OnStart
+00CDD776F6A5337D	chunk1.rpkg	006DE2C99DD8333E	chunk1.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00CEA34CBF0C46D3	chunk0.rpkg	00E858F08224F581	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnEntering|OnInterrupted|OnReached|OnStart
+00D176D53C7A0CA8	chunk0patch4.rpkg	00BC975568001A5B	chunk0patch4.rpkg	00DBE029A2634978	1	IsTalking|OnActTimeout|OnReached|OnStart
+00D62112A2A425E6	chunk0.rpkg	0059975887C4CD3D	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnInterrupted|OnReached|OnStart
+00DD867529C16097	chunk26patch4.rpkg	00CE2B72606BD98C	chunk26.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00DE170B1356D45A	chunk0patch4.rpkg	0002C9A872AD8BAC	chunk0.rpkg	00DBE029A2634978	1	HitGolfBall|OnActTimeout|OnGolfBallShot|OnReached|OnStart|PollTrueexplosiveballHit
+00E0996F9731AEAB	chunk1.rpkg	00B6F4A312B1797D	chunk1.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart|Tablet_Off|Tablet_On
+00E28947D50F3338	chunk0patch4.rpkg	00449072C564137B	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00E380842B88D71C	chunk0patch4.rpkg	003C8D734A4FE07E	chunk0.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00E5565B86A2897C	chunk1patch4.rpkg	0002D3404D7967AE	chunk1.rpkg	00DBE029A2634978	1	OnActDone|OnReached|OnStart|Push_Button
+00E82C0CA44519E1	chunk28.rpkg	002D74D3AF33265F	chunk28.rpkg		1	OnActTimeout|OnNoItem|OnReached|OnStart
+00E82C0CA44519E1	chunk28.rpkg	002D74D3AF33265F	chunk8.rpkg		1	OnActTimeout|OnNoItem|OnReached|OnStart
+00E82C0CA44519E1	chunk8.rpkg	002D74D3AF33265F	chunk28.rpkg		1	OnActTimeout|OnNoItem|OnReached|OnStart
+00E82C0CA44519E1	chunk8.rpkg	002D74D3AF33265F	chunk8.rpkg		1	OnActTimeout|OnNoItem|OnReached|OnStart
+00E98D8EB05EF7FA	chunk0patch4.rpkg	00EE5888C3F46893	chunk0patch4.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00EDFACCF83BC81E	chunk8.rpkg	007D0D82F2ED78C5	chunk8.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart
+00FB6008A9E311E3	chunk0patch4.rpkg	00CB391D392DC57F	chunk0patch3.rpkg	00DBE029A2634978	1	OnActTimeout|OnReached|OnStart

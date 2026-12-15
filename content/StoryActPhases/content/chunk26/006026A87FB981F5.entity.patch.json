@@ -1,0 +1,245 @@
+{
+  "tempHash": "006026A87FB981F5",
+  "tbluHash": "000A254D361DC059",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "9a61e1fe2679cdd3",
+        {
+          "RemoveEventConnection": [
+            "OnActTimeout",
+            "Done",
+            "e80abec2a35a32c6"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "9a61e1fe2679cdd3",
+        {
+          "AddEventConnection": [
+            "OnActTimeout",
+            "Done",
+            "d8eea339c8901e4f"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "e80abec2a35a32c6",
+        {
+          "RemoveEventConnection": [
+            "OnStart",
+            "Start",
+            "9a61e1fe2679cdd3"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "e80abec2a35a32c6",
+        {
+          "AddEventConnection": [
+            "OnStart",
+            "Start",
+            "71e4639281f2d380"
+          ]
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "149bae0a8dc65a18",
+        {
+          "parent": "ce2124f1b4ae064c",
+          "name": "WOC act use native starts",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d2357f4800928782",
+        {
+          "parent": "ce2124f1b4ae064c",
+          "name": "WOC act completion receipt",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "960537547b686396",
+        {
+          "parent": "71e4639281f2d380",
+          "name": "WOC act deferred input",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "71e4639281f2d380",
+        {
+          "parent": "ce2124f1b4ae064c",
+          "name": "WOC act entry",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Start": {
+              "Poll": [
+                "4fe468fcf33262c3"
+              ]
+            },
+            "WOCApply": {
+              "SetFalse": [
+                "960537547b686396",
+                "2ab1c6d58b3226df",
+                "d2357f4800928782"
+              ],
+              "Start": [
+                "9a61e1fe2679cdd3"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "4fe468fcf33262c3",
+        {
+          "parent": "71e4639281f2d380",
+          "name": "WOC act check authority",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "149bae0a8dc65a18"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "WOCApply": [
+                "71e4639281f2d380"
+              ]
+            },
+            "PollFalse": {
+              "SetFalse": [
+                "2ab1c6d58b3226df"
+              ],
+              "SetTrue": [
+                "960537547b686396"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2ab1c6d58b3226df",
+        {
+          "parent": "d8eea339c8901e4f",
+          "name": "WOC act deferred input",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d8eea339c8901e4f",
+        {
+          "parent": "ce2124f1b4ae064c",
+          "name": "WOC act entry",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Done": {
+              "Poll": [
+                "51f324918d53d33c"
+              ]
+            },
+            "WOCApply": {
+              "SetFalse": [
+                "960537547b686396",
+                "2ab1c6d58b3226df"
+              ],
+              "Done": [
+                "e80abec2a35a32c6"
+              ],
+              "SetTrue": [
+                "d2357f4800928782"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "51f324918d53d33c",
+        {
+          "parent": "d8eea339c8901e4f",
+          "name": "WOC act check authority",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "149bae0a8dc65a18"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "WOCApply": [
+                "d8eea339c8901e4f"
+              ]
+            },
+            "PollFalse": {
+              "SetFalse": [
+                "960537547b686396"
+              ],
+              "SetTrue": [
+                "2ab1c6d58b3226df"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

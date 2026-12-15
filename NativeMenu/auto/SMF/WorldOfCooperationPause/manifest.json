@@ -1,0 +1,16 @@
+{
+  "id": "CrystalMaze.WorldOfCooperation.Pause",
+  "name": "World of Cooperation - Pause (AUTO)",
+  "version": "1.6.2",
+  "frameworkVersion": "2.32.3",
+  "authors": [
+    "Crystal Maze"
+  ],
+  "description": "Use local game text for the pause tab. Enable this module on both PCs.",
+  "contentFolders": [
+    "content"
+  ],
+  "blobsFolders": [
+    "blobs"
+  ]
+}

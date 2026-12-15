@@ -1,0 +1,256 @@
+{
+  "tempHash": "00C86C2369383724",
+  "tbluHash": "00CABF3E4584C84C",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "84d19b6a21fda23e",
+        {
+          "RemoveEventConnection": [
+            "TimeOut",
+            "Set",
+            "85f358964b9f5144"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "84d19b6a21fda23e",
+        {
+          "RemoveEventConnection": [
+            "TimeOut",
+            "Set",
+            "d0ecd2d31d8c1f3b"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "84d19b6a21fda23e",
+        {
+          "AddEventConnection": [
+            "TimeOut",
+            "Set",
+            "eaed1b5cff03c75f"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "90d9e46cfa83c245",
+        {
+          "RemoveEventConnection": [
+            "OnEnterDrama",
+            "Set",
+            "d0ecd2d31d8c1f3b"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "90d9e46cfa83c245",
+        {
+          "RemoveEventConnection": [
+            "OnEnterDrama",
+            "Set",
+            "85f358964b9f5144"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "90d9e46cfa83c245",
+        {
+          "AddEventConnection": [
+            "OnEnterDrama",
+            "Set",
+            "0299d09dfdfe50aa"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "90d9e46cfa83c245",
+        {
+          "RemoveEventConnection": [
+            "OnUnpauseDrama",
+            "Set",
+            "d0ecd2d31d8c1f3b"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "90d9e46cfa83c245",
+        {
+          "RemoveEventConnection": [
+            "OnUnpauseDrama",
+            "Set",
+            "85f358964b9f5144"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "90d9e46cfa83c245",
+        {
+          "AddEventConnection": [
+            "OnUnpauseDrama",
+            "Set",
+            "4eeb58d47357383d"
+          ]
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "160ea031f437726d",
+        {
+          "parent": "084bc2271e73a955",
+          "name": "WOC actor variation state",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a9088e7fc05a85ae",
+        {
+          "parent": "160ea031f437726d",
+          "name": "WOC actor variation state",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "3bc48f46ef239273",
+        {
+          "parent": "160ea031f437726d",
+          "name": "WOC actor variation selection",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Set": {
+              "Poll": [
+                "a838443869a0d779"
+              ]
+            },
+            "WOCApply": {
+              "Set": [
+                "d0ecd2d31d8c1f3b"
+              ],
+              "SetTrue": [
+                "a9088e7fc05a85ae"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a838443869a0d779",
+        {
+          "parent": "160ea031f437726d",
+          "name": "WOC actor variation authority",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "160ea031f437726d"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "WOCApply": [
+                "3bc48f46ef239273"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "eaed1b5cff03c75f",
+        {
+          "parent": "084bc2271e73a955",
+          "name": "WOC actor variation ordered Set",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Set": {
+              "Set": [
+                "85f358964b9f5144",
+                "3bc48f46ef239273"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0299d09dfdfe50aa",
+        {
+          "parent": "084bc2271e73a955",
+          "name": "WOC actor variation ordered Set",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Set": {
+              "Set": [
+                "3bc48f46ef239273",
+                "85f358964b9f5144"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "4eeb58d47357383d",
+        {
+          "parent": "084bc2271e73a955",
+          "name": "WOC actor variation ordered Set",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Set": {
+              "Set": [
+                "3bc48f46ef239273",
+                "85f358964b9f5144"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

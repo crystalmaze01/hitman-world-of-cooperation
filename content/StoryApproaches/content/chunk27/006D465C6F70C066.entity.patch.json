@@ -1,0 +1,175 @@
+{
+  "tempHash": "006D465C6F70C066",
+  "tbluHash": "0056098CF4136A8D",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "364bcd89ef5e4d5d",
+        {
+          "PatchArrayPropertyValue": [
+            "m_aValues",
+            [
+              {
+                "AddItemBefore": [
+                  "7a6458c8e53fa028",
+                  "715be462d465a330"
+                ]
+              },
+              {
+                "RemoveItemByValue": "7a6458c8e53fa028"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "497866d10959c322",
+        {
+          "parent": "c8ea732f90321420",
+          "name": "WOC approach use native",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "db757e90f65d0bb7",
+        {
+          "parent": "c8ea732f90321420",
+          "name": "WOC approach host result",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6ee1d9e936b6bcc2",
+        {
+          "parent": "c8ea732f90321420",
+          "name": "WOC approach local positive",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ef9d5397ae9a0c05",
+        {
+          "parent": "c8ea732f90321420",
+          "name": "WOC approach local negative",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "400bb6321dd3c5b7",
+        {
+          "parent": "c8ea732f90321420",
+          "name": "WOC approach local input",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ALL"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "497866d10959c322",
+                "7a6458c8e53fa028"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "715be462d465a330",
+        {
+          "parent": "c8ea732f90321420",
+          "name": "WOC approach shared result",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "400bb6321dd3c5b7",
+                "db757e90f65d0bb7"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "931945270aebd6d6",
+        {
+          "parent": "c8ea732f90321420",
+          "name": "WOC approach query",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "7a6458c8e53fa028"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "SetTrue": [
+                "6ee1d9e936b6bcc2"
+              ]
+            },
+            "PollFalse": {
+              "SetTrue": [
+                "ef9d5397ae9a0c05"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

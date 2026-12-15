@@ -1,0 +1,320 @@
+{
+  "tempHash": "009613F820E477D4",
+  "tbluHash": "00A91EC7439FCD5B",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "7cd3578391016492",
+        {
+          "RemoveEventConnection": [
+            "OnStart",
+            "Set",
+            "d4cc174f3baabc59"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "7cd3578391016492",
+        {
+          "AddEventConnection": [
+            "OnStart",
+            "Set",
+            "22750a7fc5d450e1"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "52bc8e0363405780",
+        {
+          "RemoveEventConnection": [
+            "OnActTimeout",
+            "Set",
+            "4e0f6b36a82163ac"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "52bc8e0363405780",
+        {
+          "AddEventConnection": [
+            "OnActTimeout",
+            "Set",
+            "0348cea28c4cc76d"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "611ab4f21eba45fa",
+        {
+          "RemoveEventConnection": [
+            "OnReached",
+            "Set",
+            "52af3a368a7d2590"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "611ab4f21eba45fa",
+        {
+          "AddEventConnection": [
+            "OnReached",
+            "Set",
+            "da8cdc84ec8a663b"
+          ]
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "210dc0180919c543",
+        {
+          "parent": "fffffffffffffffe",
+          "name": "WOC actor variation state",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ad5a48a62ce5c1bd",
+        {
+          "parent": "210dc0180919c543",
+          "name": "WOC actor variation state",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "da8cdc84ec8a663b",
+        {
+          "parent": "210dc0180919c543",
+          "name": "WOC actor variation selection",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Set": {
+              "Poll": [
+                "76cd7988daea2540"
+              ]
+            },
+            "WOCApply": {
+              "Set": [
+                "52af3a368a7d2590"
+              ],
+              "SetTrue": [
+                "ad5a48a62ce5c1bd"
+              ],
+              "SetFalse": [
+                "db9c262a106adfab"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "76cd7988daea2540",
+        {
+          "parent": "210dc0180919c543",
+          "name": "WOC actor variation authority",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "210dc0180919c543"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "WOCApply": [
+                "da8cdc84ec8a663b"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "db9c262a106adfab",
+        {
+          "parent": "210dc0180919c543",
+          "name": "WOC actor variation state",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0348cea28c4cc76d",
+        {
+          "parent": "210dc0180919c543",
+          "name": "WOC actor variation selection",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Set": {
+              "Poll": [
+                "cd23d146fa169c9d"
+              ]
+            },
+            "WOCApply": {
+              "Set": [
+                "4e0f6b36a82163ac"
+              ],
+              "SetTrue": [
+                "db9c262a106adfab"
+              ],
+              "SetFalse": [
+                "ad5a48a62ce5c1bd"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "cd23d146fa169c9d",
+        {
+          "parent": "210dc0180919c543",
+          "name": "WOC actor variation authority",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "210dc0180919c543"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "WOCApply": [
+                "0348cea28c4cc76d"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "fbafd41201645b7d",
+        {
+          "parent": "fffffffffffffffe",
+          "name": "WOC actor variation state",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a88c601373d7a18d",
+        {
+          "parent": "fbafd41201645b7d",
+          "name": "WOC actor variation state",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "22750a7fc5d450e1",
+        {
+          "parent": "fbafd41201645b7d",
+          "name": "WOC actor variation selection",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+          "inputCopying": {
+            "Set": {
+              "Poll": [
+                "29f39e0baed0469f"
+              ]
+            },
+            "WOCApply": {
+              "Set": [
+                "d4cc174f3baabc59"
+              ],
+              "SetTrue": [
+                "a88c601373d7a18d"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "29f39e0baed0469f",
+        {
+          "parent": "fbafd41201645b7d",
+          "name": "WOC actor variation authority",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "fbafd41201645b7d"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "WOCApply": [
+                "22750a7fc5d450e1"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

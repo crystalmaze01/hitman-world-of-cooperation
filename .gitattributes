@@ -1,0 +1,3 @@
+# Preserve the exact bytes used for SMF patching and the release checksums.
+* -text
+*.png binary

@@ -1,0 +1,104 @@
+{
+  "tempHash": "00E82C0CA44519E1",
+  "tbluHash": "002D74D3AF33265F",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "fb087287d8ba6915",
+        {
+          "RemoveAllEventConnectionsForTrigger": [
+            "OnNoItem",
+            "Start"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "fb087287d8ba6915",
+        {
+          "AddEventConnection": [
+            "OnNoItem",
+            "Poll",
+            "2a1f78945b92123f"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "316217cbe9d14c71",
+        {
+          "AddInputCopyConnection": [
+            "WOCStartFallback",
+            "Start",
+            "5b3030baa53a85a7"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "316217cbe9d14c71",
+        {
+          "AddPropertyAliasConnection": [
+            "WOCFallbackMode",
+            {
+              "originalProperty": "m_rValueEntity",
+              "originalEntity": "2a1f78945b92123f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0e9c4502add75e3d",
+        {
+          "parent": "316217cbe9d14c71",
+          "name": "WOC local fallback",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2a1f78945b92123f",
+        {
+          "parent": "316217cbe9d14c71",
+          "name": "WOC choose fallback",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "0e9c4502add75e3d"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "Start": [
+                "5b3030baa53a85a7"
+              ]
+            }
+          },
+          "outputCopying": {
+            "PollFalse": {
+              "WOCFallbackRequested": [
+                "316217cbe9d14c71"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

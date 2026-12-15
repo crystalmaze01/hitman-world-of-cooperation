@@ -1,0 +1,13 @@
+{
+  "id": "CrystalMaze.WorldOfCooperation.PhysicalHandIns",
+  "name": "World of Cooperation - Physical Hand-ins",
+  "version": "1.0.0",
+  "frameworkVersion": "2.32.3",
+  "authors": [
+    "Crystal Maze"
+  ],
+  "description": "Adds the co-op ownership condition to stock give-item interactions. Enable this module on both PCs.",
+  "contentFolders": [
+    "content"
+  ]
+}

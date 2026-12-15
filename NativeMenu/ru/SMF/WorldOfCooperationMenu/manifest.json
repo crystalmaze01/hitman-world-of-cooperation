@@ -1,0 +1,13 @@
+{
+  "id": "CrystalMaze.WorldOfCooperation.Menu",
+  "name": "World of Cooperation - Hub (RU)",
+  "version": "1.7.2",
+  "frameworkVersion": "2.32.3",
+  "authors": [
+    "Crystal Maze"
+  ],
+  "description": "Offline Co-op tab. Leave HUB disabled when playing through Peacock.",
+  "contentFolders": [
+    "content"
+  ]
+}

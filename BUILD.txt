@@ -1,0 +1,48 @@
+HITMAN: World of Cooperation Build 29 / Revision 88 — source for the Windows x64 plugin
+
+Run python tools/NativeMenu.py to regenerate both native menu variants after changing the template. The generated files are included in source control.
+
+Read NOTICE.txt and LICENSE. This archive contains the plugin, network core, original relay, package builder and validation tools. See docs/TESTING.md for server, network and package checks.
+
+Use an x64 MSVC developer shell with C++23 support, the Windows SDK, CMake 3.20 or newer, Ninja and PowerShell. Extract the source into a short path and run the following from the directory containing CMakeLists.txt.
+
+1. Obtain the SDK developer package and DirectX-Headers. The original tools\fetch-sdk.ps1 downloads and verifies the pinned archives, including extra SDK versions used upstream. Alternatively, extract the following dependencies directly.
+
+https://github.com/OrfeasZ/ZHMModSDK/releases/tag/v4.2.1
+DevPkg-ZHMModSDK.zip into _deps\devpkg (CMakeLists.txt in that folder)
+https://github.com/microsoft/DirectX-Headers/releases/tag/v1.614.0
+DirectX-Headers source into _deps\directx-headers\DirectX-Headers-1.614.0
+
+2. Configure and compile in PowerShell.
+
+cmake -S . -B build -G Ninja "-DZHMMODSDK_DEVPKG_DIR=$PWD/_deps/devpkg" "-DDIRECTX_HEADERS_DIR=$PWD/_deps/directx-headers/DirectX-Headers-1.614.0" -DCOOP_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_TRY_COMPILE_CONFIGURATION=Release
+cmake --build build --target HitmanCoop coop_tests coop_nettest coop_missioncheck coop_screenplaycheck coop_posecheck --parallel 4
+.\build\core\coop_tests.exe
+
+The plugin is build\plugin\HitmanWoC.dll. The network loopback test requires local UDP delivery. Use the same DLL on both PCs. The SDK runtime is a separate dependency.
+
+NPC startup and playback regression tests
+
+The optional commands below require separate, matching playback baselines. These developer captures are not included in the public downloads. The validation directory in the source contains static inputs. These simulations do not start HITMAN.
+
+python tools/CheckCrowdPlayback.py validation
+python tools/CheckCrowdPlayback.py replay --run build/core/coop_posecheck.exe --baseline validation
+
+To inspect packet ordering on the diagnostic seeds, run build/core/coop_posecheck.exe --trace. The --audit mode prints per-actor summaries for two entry fixtures. The comparison captures use private development baselines. To compare your own changes, record a baseline with the matching test harness before editing the core.
+
+Optional offline validation of the investigation cleanup branch, from an x64 MSVC prompt
+cl /nologo /EHsc /std:c++latest /O2 /Gy /Icore\include tools\CheckInvestigation.cpp /link /OPT:REF
+.\CheckInvestigation.exe
+
+The core version resource is retained from the upstream tools. This plugin uses plugin\Src\Cooperation.rc and wire protocol 52. See NOTICE.txt for the modification date and credits.
+
+For a reproducible Release client use MSVC 14.44.35207 x64, Windows SDK 10.0.26100.0, CMake 3.31.10, Ninja, ZHMModSDK 4.2.1 and DirectX-Headers 1.614.0. Use the same embedded Python 3.13.11/zlib 1.3.1 build to reproduce compressed archive bytes.
+python tools/PackageWindows.py build HITMAN-World-of-Cooperation-Build29-Rev88-Developer.zip
+The packager uses an allowlist and fixed member timestamps. The DLL and NetTest were built a second time from a clean source archive under different source and build paths.
+
+Public test downloads
+python -B tools/PackageNexus.py build dist
+python -B tools/CheckPlayerPackage.py dist build
+python -B tools/PackageSource.py dist
+Run on a clean checkout before publishing. Provide the two alternatives and corresponding source
+on the same page. Keep the validation zip, generic developer bundle and optional relay separate.
