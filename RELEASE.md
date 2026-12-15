@@ -101,7 +101,7 @@ Install the mod on **both PCs**. You’ll each need the same mod build, HITMAN o
 - Loading a save, restarting, spectating or returning to the menu can cause a crash. Each player needs their own compatible save. The spectator view can stay black and white or leave the cursor on screen.
 - Automatic mission launch and checkpoint recovery are experimental. The team rating is an estimate. The game handles official progression.
 
-This build passed local tests for co-op logic, direct and relay connections, menu layouts and installation files. I haven’t tested a full mission on two PCs with this exact build yet.
+This build passed local tests for co-op logic, direct and relay connections, menu layouts and installation files. A friend and I have played many missions together from start to finish, including on Build 29, Revision 88.
 
 ## If something goes wrong
 
