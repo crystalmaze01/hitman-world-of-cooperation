@@ -2,9 +2,13 @@
 
 **Build 29 · Revision 88 · Windows x64**
 
-Hi, I’m Crystal Maze. This is the first public test of **World of Cooperation**, a two-player co-op mod for HITMAN World of Assassination on PC.
+**Play full HITMAN World of Assassination missions with a friend on PC.**
 
-**You’ll both need Simple Mod Framework, even if you use Peacock.** I’d start with a fresh mission and keep a backup of your saves.
+In **World of Cooperation**, you each choose your own suit and loadout. Take on a Mission Story together or split up and follow different leads. On supported routes, either of you can pick up where the other left off.
+
+A camera catches you on the way in. Your partner wipes the footage from the security room, clearing the evidence for both of you. If your partner goes down, you have two minutes to reach them, get them back on their feet and finish the mission together.
+
+**Both players need Simple Mod Framework, including when playing through Peacock.**
 
 [Download the pre-release](https://github.com/crystalmaze01/hitman-world-of-cooperation/releases/tag/build-29-rev-88) · [What stays in sync](#what-stays-in-sync) · [Installation](#installation) · [Full feature list](#main-features) · [Known issues](#known-issues) · [Build from source](BUILD.txt)
 
@@ -72,7 +76,7 @@ Coverage varies by mission. Each PC runs its own copy of the game, so an NPC, a 
 
 ## Installation
 
-Install the mod on **both PCs**. You’ll each need the same mod build, HITMAN on Windows x64 and access to the mission you want to play. I used game version 3.300.0 as the reference for this build.
+Install the mod on **both PCs**. You’ll each need the same mod build, HITMAN on Windows x64 and access to the mission you want to play. The reference game version is 3.300.0. Back up your saves and start a fresh mission for your first session.
 
 | Download | Hub (AUTO) in SMF | How to get the Co-op tab |
 | --- | --- | --- |
