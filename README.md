@@ -1,6 +1,10 @@
-# HITMAN: World of Cooperation
+<a name="top"></a>
 
-**Build 29 · Revision 88 · Windows x64**
+![HITMAN: World of Cooperation — Dual Protocol](docs/nexus/banner.png)
+
+<p align="center"><strong>Build 29 · Revision 88</strong> &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; Two players &nbsp; / &nbsp; Free and open source</p>
+
+<p align="center"><a href="https://github.com/crystalmaze01/hitman-world-of-cooperation/releases/tag/build-29-rev-88"><strong>Download 29.88</strong></a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#default-controls">Controls</a> &nbsp; · &nbsp; <a href="#known-issues">Known issues</a> &nbsp; · &nbsp; <a href="https://www.nexusmods.com/hitman3/mods/1644?tab=description">Nexus Mods</a></p>
 
 **Play full HITMAN World of Assassination missions with a friend on PC.**
 
@@ -10,172 +14,207 @@ A camera catches you on the way in. Your partner wipes the footage from the secu
 
 **Both players need Simple Mod Framework, including when playing through Peacock.**
 
-[Download the pre-release](https://github.com/crystalmaze01/hitman-world-of-cooperation/releases/tag/build-29-rev-88) · [What stays in sync](#what-stays-in-sync) · [Installation](#installation) · [Full feature list](#main-features) · [Known issues](#known-issues) · [Build from source](BUILD.txt)
+![The Co-op tab in HITMAN with Create session selected](docs/highlights/Main-Menu.png)
 
-![The Co-op tab in the HITMAN main menu with Create session selected](docs/highlights/Main-Menu.png)
+<a name="highlights"></a>
+<a name="main-features"></a>
 
-## Highlights
+![Key features](docs/nexus/features.svg)
+
+- **[Shared missions](#shared-missions)** · Work on the same lead, share access to restricted areas or follow separate Mission Stories.
+- **[Independent loadouts](#gameplay)** · Choose your own suits, disguises, equipment and weapon skins.
+- **[A shared world](#what-stays-in-sync)** · See your partner’s interactions with NPCs, doors, cameras, recorders and more.
+- **[Partner recovery](#recovery)** · Revive a downed partner or watch them finish the mission.
+- **[Team Link](#team-link)** · Mark a location, send a signal, chat or check the radar without leaving the game.
+- **[Co-op menus](#interface)** · Set up a session, customize the HUD, review team stats or practice with [ECHO](#echo).
+
+<a name="gameplay"></a>
+
+![Cooperative gameplay](docs/nexus/gameplay.svg)
+
+Start together from **Co-op** in the main menu. Invite a Steam friend, connect directly or use a join code with a configured relay. Run a ready check, start a countdown or regroup from **My session**. The host can close the session there, and the guest can leave at any time.
+
+When you split up, you can each follow a different lead. Your partner can be deep inside the mission while you’re still looking for a way through the front door.
+
+<a name="shared-missions"></a>
+
+![Shared mission experience](docs/nexus/missions.svg)
 
 ### Quests
 
-![Two partners working on objectives in town and in the Sapienza lab](docs/highlights/Quests.png)
+![Two players working on separate objectives in town and in the Sapienza lab](docs/highlights/Quests.png)
 
-You can split up and work on the same objective. For instance, your friend can collect an invitation while you head to the entrance. Where the mission supports shared access, you can both get in.
+Your friend picks up an invitation while you head to the entrance. On supported routes, you both get access. The same applies to certain tickets and keycards. If someone needs the physical item, the player carrying it hands it over and both games receive the result.
 
 ### Stories
 
-![Two players near a Mission Story conversation in Marrakesh](docs/highlights/Stories.png)
+![A Mission Story conversation in Marrakesh](docs/highlights/Stories.png)
 
-Follow the same Mission Story or head off in different directions. Either of you can advance a shared step. This works better on some routes than others, especially when an NPC has to finish a conversation or walk somewhere.
+One player can discover a Mission Story and the other can complete the next step. Supported routes share dialogue cues, script choices and instructions for where an NPC should go next. Following a different lead stays available to your partner.
 
 ### Outfits
 
-![Two players wearing different outfits at the resort](docs/highlights/Outfits.png)
+![Two agents wearing different outfits at the resort](docs/highlights/Outfits.png)
 
-Pick your own suit for Agent 47 when you plan the mission. Both players can see each other’s selected skins, right down to the suit variant. If you change into a disguise during the mission, your friend sees that change too.
+Pick your own starting suit and skin for Agent 47. You’ll see each other’s suit variants and every supported change of disguise. When you occupy a blending spot, your partner can see props like a newspaper. The spot becomes available again when you leave.
 
 ### Weapons
 
-![A partner holding a weapon in the other player’s view](docs/highlights/Weapons.png)
+![A partner’s selected weapon and finish in the other player’s view](docs/highlights/Weapons.png)
 
-Bring your own weapons and pick the skins you like. When you draw a weapon, your partner sees the model and finish you chose. You’ll see theirs too. The game also plays your partner’s shots with the sound of the weapon they’re holding.
+You each bring your own equipment. Your partner sees the model and finish of supported weapons and hears your shots from your position. The sound depends on the weapon, distance and surroundings. Both PCs need the matching assets.
 
-### Revive
+<a name="what-stays-in-sync"></a>
 
-![The rescue prompt shows the distance to a downed partner and time remaining](docs/highlights/Revive.png)
+![World and NPC synchronization](docs/nexus/world.svg)
 
-When your partner goes down, you have two minutes to reach them. Get close and hold **H** to help them up. If time runs out, they can watch you finish the mission.
+**Doors and alarms.** Open a door or use a switch and your partner sees the change on supported objects. If you both use the same device at once, the host resolves conflicting actions. The games also share alarms, lockdowns and evacuation routes.
 
-### Team Link
+**NPCs and bodies.** Both games exchange movement, poses, alerts, knockouts and deaths. Your partner can see you drag a body, let go, hide it in a container or take a disguise. When you move apart, the mod can transfer control of an NPC between PCs and recover missed movement updates.
+
+**Cameras and evidence.** Break a camera and it stops working for both players. Recordings made before it broke still count. Either player can erase the footage or destroy the recorder to clear that evidence for the team.
+
+**Team Silent Assassin.** If the only issue was camera footage, the team estimate can recover once both games register the erasure. HITMAN calculates your official results separately.
+
+<a name="recovery"></a>
+
+![Partner recovery](docs/nexus/recovery.svg)
+
+![Revive prompt showing distance and time remaining](docs/highlights/Revive.png)
+
+Every time your partner goes down you get **120 seconds** to reach them. Stand beside them and hold **H** to help them up. If the timer runs out, they can follow you in spectator mode and use **F8** to switch views.
+
+<a name="team-link"></a>
+
+![Team Link](docs/nexus/team-link.svg)
 
 ![Team Link with Danger selected, a shared mark and the team radar](docs/highlights/TeamLink.png)
 
-A tap of **F6** tells your friend where to look. Hold it, pick a signal with the arrow keys and let go to send. For anything that takes more than a quick “wait here”, there’s team chat on **F5**.
+The radar shows your partner’s position, movement trail, distance and elevation relative to you. The HUD keeps their health and direction visible when they move off screen. Each of you can place one mark at a time. Signals are silent, and the chat panel counts unread messages.
 
-*That’s ECHO in a few of the screenshots. It’s a local test partner you can add from My session → Session and bot → Add test bot.*
-
-## What stays in sync
-
-### Cameras and evidence
-
-If a camera catches your friend, you can be the one who gets rid of the footage. Erase the recordings or destroy the recorder and the mod shares that result with both games. Breaking a single camera also breaks it for your partner. It won’t erase anything the camera already recorded.
-
-The team’s **Silent Assassin** estimate tracks who was recorded and whether the evidence is gone. If footage was the only thing counting against you, the estimate can recover when both games register the erasure. HITMAN still calculates each player’s official score.
-
-### Missions and the world
-
-- **Mission Stories.** Either player can discover a lead or complete a shared step. You can also follow separate stories at the same time. On supported routes the mod shares script choices, dialogue cues and where a character should go next.
-- **Keycards, tickets and invitations.** One pickup can give both players access. If an NPC needs the actual item, the person carrying it has to hand it over. The mod shares the outcome.
-- **Doors and switches.** Your partner can see a door you’ve opened or a switch you’ve used. For supported devices, the host decides which interaction counts if you both try it at once.
-- **Alarms and evacuations.** The mod shares sirens, lockdowns and evacuation routes. Guards and civilians can still react at slightly different times.
-- **NPCs and bodies.** Both games exchange movement, poses, alerts, knockouts and deaths. Your partner can see you drag a body, let go of it, hide it in a container or take a disguise.
-- **Blending in.** When you take a supported spot, it stays occupied until you leave. Your partner can see props such as the newspaper you’re reading.
-- **Team Link.** Marks, signals, chat, rescue timers and team stats travel between the two games. Your name display, HUD size and panel positions stay local.
-
-Coverage varies by mission. Each PC runs its own copy of the game, so an NPC, a line of dialogue or a scripted interaction can still fall out of sync.
-
-## Installation
-
-Install the mod on **both PCs**. You’ll each need the same mod build, HITMAN on Windows x64 and access to the mission you want to play. The reference game version is 3.300.0. Back up your saves and start a fresh mission for your first session.
-
-| Download | Hub (AUTO) in SMF | How to get the Co-op tab |
-| --- | --- | --- |
-| **Peacock** | **Leave HUB disabled** | Copy `WorldOfCooperation.plugin.js` from `Peacock/plugins` to your Peacock `plugins` folder. HUB isn’t included in this download. |
-| **Offline** | **Enable HUB** | Use the included `WorldOfCooperationMenu` module and the offline game menu. You can still play together. |
-
-**Keep Pause (AUTO) enabled in both setups.** With Peacock, only the main-menu HUB stays off.
-
-1. Close HITMAN and Peacock. Install [ZHMModSDK 4.2.1](https://github.com/OrfeasZ/ZHMModSDK/releases/tag/v4.2.1) and a version of [Simple Mod Framework (SMF)](https://github.com/atampy25/simple-mod-framework/releases) that supports your game.
-2. Extract **one** of the two player downloads to a temporary folder. Copy `Retail/mods/HitmanWoC.dll` into your game’s `Retail/mods` folder.
-3. Open `mod-mgr/Mods` in the download. Copy the individual module folders into your SMF installation’s `Mods` folder. Each module should contain its own `manifest.json`. Don’t import the entire download as one SMF mod.
-4. Open **SMF Mod Manager**. Enable **Pause (AUTO)**, **Physical Hand-ins**, **Shared Story Professions**, **Shared NPC Approaches**, **Shared NPC Movement Presets** and **Shared NPC Screenplays**.
-5. Set **Hub (AUTO)** as shown in the table. Select **Apply Enabled Mods** to deploy the modules. Wait for deployment to finish successfully.
-6. Start Peacock if you use it, then launch HITMAN. Enable **HitmanWoC** in the ZHMModSDK **Mods** menu. Restart HITMAN if prompted.
-
-[Step-by-step installation and troubleshooting](INSTALL.md) · The **Source** download is for developers. `SHA256SUMS.txt` lists all three archives.
-
-## Start a session
-
-1. Open **Co-op → Create session** and invite a friend through Steam if it’s available. Your friend can also choose **Join session** and enter your address. Join codes require a configured relay.
-2. Have your friend stay in the main menu with **Follow the host** enabled. Pick a mission and start it. If they’re still waiting after 12 seconds, they can start the same mission manually.
-
-## Default controls
+### Default controls
 
 | Key | Action |
 | --- | --- |
-| **F5** | Open team chat |
-| **F6** | Place or clear a mark |
-| **Hold F6 + arrow** | ↑ Danger · ← Hold position · ↓ Need help · → Confirm. Release F6 to send. |
-| **Hold H** | Revive a nearby partner during the two-minute rescue window |
-| **F8** | Switch view while spectating |
+| **F5** | Open team chat. |
+| **Tap F6** | Mark a location or NPC. Tap the same point to clear it. |
+| **Hold F6 + arrow** | ↑ Danger · ← Hold position · ↓ Need help · → Confirm. Release F6 to send, or release without choosing to cancel. |
+| **Hold H** | Revive a nearby partner. |
+| **F8** | Switch views while spectating. |
 
-## Main features
+<a name="interface"></a>
 
-### Sessions
+![Interface and HUD](docs/nexus/interface.svg)
 
-- Invite a Steam friend, connect directly or use a join code with a compatible relay. No public relay is configured by default.
-- Check ping, jitter and packet loss. Streamer mode hides addresses and codes on screen.
-- Run a ready check or countdown, regroup, leave as a guest or close the session as host.
-- Let the host choose a mission. On compatible contracts the guest can follow from the main menu. You can wait for a slower PC at the start and try to reconnect if the connection drops.
+- **Settings → Interface → Arrange HUD** lets you move panels and the Team Link selector or reset their positions. Hide names, adjust scale from 75% to 175%, choose colours and distance units or enable colour-blind mode.
+- **Controls** lets you rebind Team Link. You can also adjust partner sounds and NPC detail in Settings.
+- **My session** shows latency, jitter and packet loss. Use streamer mode to hide addresses and session codes on screen.
+- **Mission** compares targets, other kills, knockouts, detections, bodies found, camera incidents, erased recordings and challenges. Review team pickups and your estimated rating alongside each player’s stats.
 
-### Playing together
+<a name="languages"></a>
 
-- [Shared mission progress and world interactions](#what-stays-in-sync) cover story routes, access, hand-ins, cameras and recordings, alarms, NPCs, bodies and occupied spots.
-- Your starting suit, outfit changes and the weapon variants you carry are visible to your partner when both games have the matching assets. Partner sounds play in the world. Distance and the surroundings affect what each of you hears.
-- When you split up, the mod can pass control of an NPC between PCs and recover movement updates after packet loss. You can adjust NPC detail in Settings.
+![Multilingual support](docs/nexus/languages.svg)
 
-### Rescue and saves
+The interface follows your game language by default. You can also choose **English, French, German, Italian, Spanish, Russian, Japanese, Simplified Chinese or Traditional Chinese**. Some text falls back to English if a translation or font is missing.
 
-- Each time a player goes down, the rescue timer starts at 120 seconds. Hold **H** beside them to help.
-- Use **F8** to switch between watching your friend and opening the menu. The mod tries to keep play moving while someone checks the map, inventory or menus.
-- Matching local checkpoints can help restore both players’ positions. The mod doesn’t transfer save files and only recognizes certain Windows save folders.
+<a name="echo"></a>
 
-### Team Link and the HUD
+![ECHO local testing](docs/nexus/echo.svg)
 
-- Chat on **F5**. The team panel counts unread messages.
-- Tap **F6** to mark a place or an NPC. Tap the same point to clear it. Each player gets one mark.
-- Hold **F6** and choose a direction. **↑** marks danger, **←** asks your friend to wait, **↓** calls for help and **→** confirms a signal or ready check. Release F6 to send. Release without choosing to cancel.
-- Signals appear on the HUD without chimes. You can adjust partner sounds separately and rebind Team Link in Controls.
-- Check health, distance, height differences, off-screen direction, marks and movement trails on the HUD and team map.
-- Under **Settings → Interface → Arrange HUD**, move panels and the Team Link selector or reset their positions. You can hide names, scale the HUD from 75% to 175%, change colours and distance units, or turn on colour-blind mode.
-- Match the game language or choose English, Russian, French, German, Italian, Spanish, Japanese, Simplified Chinese or Traditional Chinese. Some text and missing fonts fall back to English.
+The partner in several screenshots is **ECHO**. Select **My session → Session and bot → Add test bot** to try the HUD, marks and recovery on your own. Use `/follow`, `/stay`, `/mark` or `/down` in chat. ECHO can replay movement and acknowledge signals. It can’t make mission decisions or test a real network connection.
 
-### Mission results and local testing
+<a name="dual-protocol"></a>
 
-- Compare targets, other kills, knockouts, detections, bodies found, camera events, erased recordings and challenges for each player. Review team pickups, session records and the estimated team Silent Assassin rating.
-- Try **/follow**, **/stay**, **/mark** and **/down** with ECHO. It mirrors recorded movement and can acknowledge signals. It can’t make mission decisions or test a real network connection.
-- Check the local log for performance counters and connection diagnostics.
+![Dual Protocol](docs/nexus/dual-protocol.svg)
 
-## Known issues
+In **Dual Protocol**, Diana Burnwood directs two operatives who share the identity of Agent 47. This is an original, non-canonical story concept in development for World of Cooperation. The current build lets you play HITMAN’s existing missions together.
 
-- **Push near ledges.** The game can still let you push your co-op partner over a ledge. Avoid using Push when your partner is near the edge. A fix is planned for a future update.
-- **Skins and audio.** Both PCs need the matching game assets. A missing suit may use a substitute, and some weapon variants, props or sounds may be missing. The mod doesn’t transfer custom skin files.
-- NPCs can take different routes on each PC. Some story steps, conversations and items can fall out of sync. Revive animations can look awkward.
-- Loading a save, restarting, spectating or returning to the menu can cause a crash. Each player needs their own compatible save. The spectator view can stay black and white or leave the cursor on screen.
-- Automatic mission launch and checkpoint recovery are experimental. The team rating is an estimate. The game handles official progression.
+<a name="requirements"></a>
 
-This build passed local tests for co-op logic, direct and relay connections, menu layouts and installation files. A friend and I have played many missions together from start to finish, including on Build 29, Revision 88.
+![Requirements](docs/nexus/requirements.svg)
 
-## If something goes wrong
+On **both PCs** you’ll need HITMAN World of Assassination for Windows x64, access to the selected mission, the same mod build, [ZHMModSDK 4.2.1](https://github.com/OrfeasZ/ZHMModSDK/releases/tag/v4.2.1) and [Simple Mod Framework (SMF)](https://github.com/atampy25/simple-mod-framework/releases). The reference game version is **3.300.0**.
 
-If something happens on one screen but not the other, tell me what each of you saw at that moment.
+<a name="installation"></a>
 
-[Open an issue](https://github.com/crystalmaze01/hitman-world-of-cooperation/issues/new/choose) with the mission, who hosted, which menu you used, both build numbers and the steps that led up to it. Mention ECHO if you were testing alone. Please leave out names, IP addresses, join codes and local paths. Don’t post raw logs, crash dumps or saves.
+![Installation](docs/nexus/installation.svg)
 
-[Build instructions](BUILD.txt) · [Testing](docs/TESTING.md) · [Project notices](NOTICE.txt) · [Release notes](RELEASE.md)
+Choose one download per PC. Both editions support multiplayer. **Offline** means you use HITMAN’s offline menu.
 
-## Shout outs
+| Download | Hub (AUTO) in SMF | Pause (AUTO) in SMF |
+| --- | --- | --- |
+| [Peacock Edition](https://github.com/crystalmaze01/hitman-world-of-cooperation/releases/download/build-29-rev-88/HITMAN-World-of-Cooperation-Build29-Rev88-Peacock.zip) | **Off** or absent | **On** |
+| [Offline Edition](https://github.com/crystalmaze01/hitman-world-of-cooperation/releases/download/build-29-rev-88/HITMAN-World-of-Cooperation-Build29-Rev88-Offline.zip) | **On** | **On** |
 
-Thanks to **Jordan Rodrigues** for [HITMAN Co-op](https://github.com/JordanRodrigues021/hitman-coop), where this project started.
+1. Close HITMAN and Peacock. Back up your mods and saves. Install the SDK and SMF, then extract the player ZIP to a temporary folder.
+2. Copy `Retail/mods/HitmanWoC.dll` into the game’s `Retail/mods` folder. If `HitmanCoop.dll` is present, move it outside the game folder to prevent a conflict. For **Peacock**, also copy `Peacock/plugins/WorldOfCooperation.plugin.js` into your Peacock `plugins` folder.
+3. Copy the folders **inside** `mod-mgr/Mods` into your SMF `Mods` folder. Each module should contain its own `manifest.json`. Don’t import the entire ZIP as one mod.
+4. In SMF, enable **Pause (AUTO)**, **Physical Hand-ins**, **Shared Story Professions**, **Shared NPC Approaches**, **Shared NPC Movement Presets** and **Shared NPC Screenplays**. Set **Hub (AUTO)** according to the table.
+5. Select **Apply Enabled Mods** and wait for deployment to finish. Start Peacock if you use it, then launch HITMAN. Enable **HitmanWoC** in the ZHMModSDK **Mods** menu. Restart HITMAN if prompted.
 
-Thanks to **OrfeasZ and the ZHMModSDK contributors**, the **Simple Mod Framework** and **Peacock** communities, and everyone who’s spent an evening testing missions with me.
+[Detailed installation, module folders and removal](INSTALL.md) · [Verify the downloads](https://github.com/crystalmaze01/hitman-world-of-cooperation/releases/download/build-29-rev-88/SHA256SUMS.txt)
 
-## AI disclosure
+### Start a session
 
-I use **OpenAI Codex (Astra)** to write a substantial part of the code, interface and automated tests. The original project also credits **Claude by Anthropic**. I used AI tools for some menu artwork and ChatGPT to help write this page. I direct development, test the mod and take responsibility for what I publish.
+1. **Host** — Select **Co-op → Create session**. Invite your friend through Steam if available, or have them choose **Join session** and enter your address. Join codes need a compatible relay configured on both PCs.
+2. **Guest** — Stay in the main menu with **Follow the host** enabled. Have the host start a fresh mission. Automatic launch depends on the contract. If nothing happens after 12 seconds, start the same mission manually.
 
-## License and support
+<a name="troubleshooting"></a>
 
-The modified code is distributed under GNU GPL v3 or later. The source download includes build instructions, the license and original credits. Game content and third-party projects remain the property of their respective owners.
+![Troubleshooting](docs/nexus/troubleshooting.svg)
 
-World of Cooperation is an unofficial community project. It is not affiliated with or endorsed by IO Interactive. Please direct questions about this build to Crystal Maze.
+**Missing Co-op tab?** Check that HitmanWoC is enabled. On Peacock, check the plugin and leave HUB disabled. Offline, enable HUB. Both setups need Pause and a successful SMF deployment.
+
+**Can’t connect?** Check the build numbers and connection method on both PCs. For a direct connection, the host’s address needs to be reachable. For a join code, both players need the same relay. [More troubleshooting](INSTALL.md#troubleshooting)
+
+<a name="development"></a>
+
+![Development status](docs/nexus/development.svg)
+
+**Build 29 · Revision 88** is the public pre-release. A friend and I have played many missions together from start to finish, including on this build. Local tests covered co-op logic, direct and relay connections, menu layouts and installation files.
+
+**Development update · 16 December 2026**
+
+The development build now includes translations for 153 more interface messages in seven languages. I’ve also added checks to stop old story choices, dialogue cues and disguise updates from carrying over when a scene ends. These changes have passed local checks and still need a two-player playtest. The 29.88 downloads are unchanged.
+
+### Known issues
+
+- **Push near ledges.** HITMAN can still offer Push on your partner. Avoid using it when they’re close to an edge. A fix is planned.
+- **NPCs and Mission Stories.** Each PC runs its own simulation. Routes, conversations, scripted actions and some items can fall out of sync. Revive animations can look awkward.
+- **Skins and audio.** A missing suit may use a substitute. Some weapon variants, props and sounds may be missing. The mod doesn’t transfer custom assets.
+- **Saves and transitions.** Reloading, restarting, spectating or returning to the menu can cause a crash. Spectator mode can leave a monochrome filter or cursor on screen.
+- **Experimental features.** Automatic mission launch, reconnection and checkpoint recovery depend on the setup. Each player needs a compatible local save. The mod doesn’t transfer saves.
+
+<a name="open-source"></a>
+
+![Open-source development](docs/nexus/open-source.svg)
+
+[Source for 29.88](https://github.com/crystalmaze01/hitman-world-of-cooperation/releases/download/build-29-rev-88/HITMAN-World-of-Cooperation-Build29-Rev88-Source.zip) · [Build instructions](BUILD.txt) · [Testing](docs/TESTING.md) · [Release notes](RELEASE.md)
+
+[Report an issue](https://github.com/crystalmaze01/hitman-world-of-cooperation/issues/new/choose) with the mission, host role, menu type, both build numbers and what each player saw. Mention ECHO if you were testing alone. Please leave out names, addresses, session codes and local paths. Don’t upload raw logs, crash dumps or saves.
+
+<a name="credits"></a>
+
+![Credits](docs/nexus/credits.svg)
+
+**Crystal Maze — Project Developer**
+
+Project direction, development, gameplay systems, synchronization, interface design, localization and testing.
+
+**Third-Party Contributions**
+
+The project incorporates open-source components from [HITMAN Co-op](https://github.com/JordanRodrigues021/hitman-coop) by **Jordan Rodrigues**.
+
+Thanks to **OrfeasZ and the ZHMModSDK contributors**, the **Simple Mod Framework** and **Peacock** communities, and everyone who has played missions with me and reported issues.
+
+**AI-assisted development**
+
+My background is in 3D modelling. I direct development and test the mod. OpenAI Codex (Astra) wrote substantial parts of the new code, interface and automated tests. I used AI tools for some menu artwork and ChatGPT to help write this page. The original HITMAN Co-op credits Claude by Anthropic.
+
+**License**
+
+Crystal Maze modified HITMAN Co-op 0.15.0 for World of Cooperation in December 2026. The modified code is available under the [GNU GPL v3.0 or later](LICENSE), without warranty. See the [dated modification notices](NOTICE.txt), [original credits](CREDITS.md) and [source history](SOURCE_HISTORY.md).
+
+World of Cooperation is an unofficial fan project. IO Interactive does not sponsor or endorse it. HITMAN and all third-party assets belong to their respective owners.
+
+[Back to top](#top)
