@@ -10,7 +10,9 @@ A camera catches you on the way in. Your partner wipes the footage from the secu
 
 **Both players need Simple Mod Framework, including when playing through Peacock.**
 
-[All features](https://github.com/crystalmaze01/hitman-world-of-cooperation/blob/main/README.md#main-features) · [Screenshots](https://github.com/crystalmaze01/hitman-world-of-cooperation/blob/main/README.md#shared-missions) · [Controls](https://github.com/crystalmaze01/hitman-world-of-cooperation/blob/main/README.md#default-controls) · [Nexus Mods](https://www.nexusmods.com/hitman3/mods/1644?tab=description)
+[All features](https://github.com/crystalmaze01/hitman-world-of-cooperation/blob/main/README.md#main-features) · [Screenshots](#screenshots) · [Controls](https://github.com/crystalmaze01/hitman-world-of-cooperation/blob/main/README.md#default-controls) · [Nexus Mods](https://www.nexusmods.com/hitman3/mods/1644?tab=description)
+
+![The Co-op tab in HITMAN with Create session selected](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/build-29-rev-88/docs/highlights/Main-Menu.png)
 
 ![Key features](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/main/docs/nexus/features.svg)
 
@@ -19,6 +21,32 @@ A camera catches you on the way in. Your partner wipes the footage from the secu
 - Check team stats and the estimated Silent Assassin rating. HITMAN calculates your official results.
 - Mark a point with **F6**, hold it for Team Link signals, or press **F5** for chat. Follow your partner on the radar and hold **H** to revive them.
 - Customize the co-op HUD, pick from nine interface languages or try a solo session with ECHO.
+
+## Screenshots
+
+### Quests
+
+![Two players working on separate objectives in town and in the Sapienza lab](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/build-29-rev-88/docs/highlights/Quests.png)
+
+### Stories
+
+![A Mission Story conversation in Marrakesh](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/build-29-rev-88/docs/highlights/Stories.png)
+
+### Outfits
+
+![Two agents wearing different outfits at the resort](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/build-29-rev-88/docs/highlights/Outfits.png)
+
+### Weapons
+
+![A partner’s selected weapon and finish in the other player’s view](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/build-29-rev-88/docs/highlights/Weapons.png)
+
+### Revive
+
+![Revive prompt showing distance and time remaining](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/build-29-rev-88/docs/highlights/Revive.png)
+
+### Team Link
+
+![Team Link with Danger selected, a shared mark and the team radar](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/build-29-rev-88/docs/highlights/TeamLink.png)
 
 ![Installation](https://raw.githubusercontent.com/crystalmaze01/hitman-world-of-cooperation/main/docs/nexus/installation.svg)
 
