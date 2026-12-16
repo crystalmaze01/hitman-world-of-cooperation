@@ -72,7 +72,6 @@ A friend and I have played many missions together from start to finish, includin
 
 - **Push near ledges.** HITMAN can still offer Push on your partner. Avoid using it when they’re close to an edge. A fix is planned.
 - **NPCs and Mission Stories.** Each PC runs its own simulation. Routes, conversations, scripted actions and some items can fall out of sync. Revive animations can look awkward.
-- **Skins and audio.** A missing suit may use a substitute. Some weapon variants, props and sounds may be missing. The mod doesn’t transfer custom assets.
 - **Saves and transitions.** Reloading, restarting, spectating or returning to the menu can cause a crash. Spectator mode can leave a monochrome filter or cursor on screen.
 - **Experimental features.** Automatic mission launch, reconnection and checkpoint recovery depend on the setup. Each player needs a compatible local save. The mod doesn’t transfer saves.
 
